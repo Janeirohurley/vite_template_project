@@ -25,7 +25,7 @@
     "@tanstack/react-router": "^1.135.0",
     "@tanstack/react-router-devtools": "^1.135.2",
     "@tanstack/router-devtools": "^1.135.2",
-    "axios": "^1.13.2",
+    "axios": "^1.15.2",
     "chart.js": "^4.5.1",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
